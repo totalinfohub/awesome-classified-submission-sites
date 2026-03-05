@@ -1,4 +1,4 @@
-# Awesome Classified Submission Sites for SEO 広告
+# Awesome Classified Submission Sites for SEO 2026
 
 A curated list of high-authority global and regional classified submission sites to boost your local SEO, generate leads, and increase brand visibility. This list is maintained by [Total InfoHub](https://totalinfohub.com/).
 
